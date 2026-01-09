@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="validation.js"></script>
+    <script src="dynamic-content.js"></script>
+    <script src="data-storage.js"></script>
+    <title>Login Page</title>
+  </head>
+  <body>
+    <div class="form-container">
+      <h1 class="name_tag">Login Page</h1>
+      <form action="blog.html" onsubmit="return validateLogin(event)">
+        <div>
+          <label for="email">email</label>
+          <input type="text" name="email" id="email" />
+          <p id="email-error" class="field-error"></p>
+        </div>
+        <div>
+          <label for="password">password</label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            placeholder="password"
+          />
+          <p id="password-error" class="field-error"></p>
+        </div>
+        <div class="remember">
+          <input type="checkbox" id="remember" name="remember" value="1" />
+          <label for="remember">Remember me</label>
+        </div>
+        <button type="submit">Login</button>
+      </form>
+      <p>Don't have account ? <a href="register.html">Register</a></p>
+    </div>
+  </body>
+</html>

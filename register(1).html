@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="validation.js"></script>
+    <script src="dynamic-content.js"></script>
+    <script src="data-storage.js"></script>
+    <title>Register</title>
+  </head>
+  <body>
+    <div class="form-container">
+      <h1 class="name_tag">Registration Page</h1>
+      <form action="login.html" onsubmit="return validateRegistration(event)">
+        <div>
+          <label for="name">Full Name</label>
+          <input id="name" type="text" placeholder="your full name" />
+          <p id="name-error" class="field-error"></p>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="write your email" />
+          <p id="email-error" class="field-error"></p>
+        </div>
+        <div>
+          <label for="username">Username</label>
+          <input id="username" type="text" placeholder="username (3+ chars)" />
+          <p id="username-error" class="field-error"></p>
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input type="password" id="password" />
+          <p id="password-error" class="field-error"></p>
+        </div>
+        <div>
+          <label for="confirm_password">Confirm Password</label>
+          <input type="password" id="confirm_password" />
+          <p id="confirm-error" class="field-error"></p>
+        </div>
+        <p id="success-message" class="success-message"></p>
+        <button type="submit">Register</button>
+        <button type="button" onclick="clearForm()">Clear Form</button>
+      </form>
+      <p>Already Have account? <a href="./login.html">Login</a></p>
+    </div>
+  </body>
+</html>
